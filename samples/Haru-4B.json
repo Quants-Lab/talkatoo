@@ -1,0 +1,42 @@
+{
+  "model": "Haru-4B",
+  "guided": true,
+  "seed": 123,
+  "load_s": 9.1,
+  "frames": 135,
+  "budget_ms": 133.33,
+  "median_ms": 62.84,
+  "p95_ms": 70.98,
+  "missed_frames": 0,
+  "peak_before_level_matching": 0.8906,
+  "state_changes": [
+    [
+      0.0,
+      "Waiting for your voice"
+    ],
+    [
+      1.2,
+      "Listening"
+    ],
+    [
+      4.0,
+      "Waiting for Haru"
+    ],
+    [
+      4.533,
+      "Listening"
+    ],
+    [
+      6.133,
+      "Waiting for Haru"
+    ],
+    [
+      7.467,
+      "Haru speaking"
+    ],
+    [
+      14.4,
+      "Waiting for your voice"
+    ]
+  ]
+}

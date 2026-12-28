@@ -1,0 +1,7 @@
+torch==2.8.0+cu128
+numpy==2.2.6
+safetensors==0.8.0
+transformers==5.22.2
+soxr==1.2.0
+silero-vad==6.3
+-e ./vendor/haru/haru

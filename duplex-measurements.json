@@ -1,0 +1,84 @@
+[
+  {
+    "kind": "synthetic capacity only, random weights and targets, no speech or API",
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "torch": "2.8.0+cu128",
+    "source_revision": "84a9271d265841543287d4044d7ef80991a2b003",
+    "triton": false,
+    "free_mib": 11832,
+    "seed": 123,
+    "allocator_cap_gib": 10.055,
+    "vocab": 4096,
+    "actions": [
+      "wait",
+      "talk",
+      "yield",
+      "clarify",
+      "local_tool",
+      "delegate",
+      "cancel",
+      "confirm"
+    ],
+    "parameters": {
+      "base": 116077952,
+      "text": 2621440,
+      "user_words": 2621440,
+      "agent_words": 2621440,
+      "action": 5120
+    },
+    "total": 123947392,
+    "train": {
+      "batch": 1,
+      "frames": 750,
+      "seconds_audio": 60.0,
+      "accumulation": 4,
+      "warmup": 3,
+      "steps": 60,
+      "mean_step_ms": 143.15,
+      "target_frames_per_s": 20956.4,
+      "peak_allocated_gib": 2.822,
+      "peak_reserved_gib": 3.002
+    }
+  },
+  {
+    "kind": "synthetic capacity only, random weights and targets, no speech or API",
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "torch": "2.8.0+cu128",
+    "source_revision": "84a9271d265841543287d4044d7ef80991a2b003",
+    "triton": false,
+    "free_mib": 11673,
+    "seed": 123,
+    "allocator_cap_gib": 9.899,
+    "vocab": 4096,
+    "actions": [
+      "wait",
+      "talk",
+      "yield",
+      "clarify",
+      "local_tool",
+      "delegate",
+      "cancel",
+      "confirm"
+    ],
+    "parameters": {
+      "base": 413198848,
+      "text": 4194304,
+      "user_words": 4194304,
+      "agent_words": 4194304,
+      "action": 8192
+    },
+    "total": 425789952,
+    "train": {
+      "batch": 1,
+      "frames": 750,
+      "seconds_audio": 60.0,
+      "accumulation": 4,
+      "warmup": 3,
+      "steps": 60,
+      "mean_step_ms": 281.93,
+      "target_frames_per_s": 10641.0,
+      "peak_allocated_gib": 8.8,
+      "peak_reserved_gib": 9.082
+    }
+  }
+]
