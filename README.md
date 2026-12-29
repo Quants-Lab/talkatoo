@@ -4,7 +4,9 @@ Talkatoo is a Windows app for comparing two full-duplex voice models, [Haru-4B](
 
 ## Set up a fresh checkout
 
-Use Windows PowerShell from the repository root. You need Git, [uv](https://docs.astral.sh/uv/), Python 3.11, `curl.exe` and an NVIDIA GPU with BF16 support and a CUDA 12.8-compatible driver. The reference machine had an RTX 4080 SUPER with 16 GB of VRAM and 64 GB of system RAM.
+To [run the CPU tests](CONTRIBUTING.md#choose-a-test), you only need Python 3.11, NumPy and soxr. You can skip the app installation and model downloads.
+
+To install the app, open Windows PowerShell in the repository root. You need Git, [uv](https://docs.astral.sh/uv/), Python 3.11, `curl.exe` and an NVIDIA GPU with BF16 support and a CUDA 12.8-compatible driver. The reference machine had an RTX 4080 SUPER with 16 GB of VRAM and 64 GB of system RAM.
 
 The repository includes source code and measurements. Setup downloads the Python packages and model files. The app and Caramel use `.venv`. Haru runs in `.haru-env` because the two model libraries depend on different versions of Hugging Face Hub.
 
